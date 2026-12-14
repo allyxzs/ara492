@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect x="6" y="6" width="228" height="228" rx="10" fill="#6b4a2f"/>
+  <rect x="18" y="18" width="204" height="204" rx="4" fill="#22302a"/>
+  <ellipse cx="70" cy="52" rx="46" ry="10" fill="#ffffff" opacity="0.06"/>
+  <ellipse cx="168" cy="196" rx="52" ry="9" fill="#ffffff" opacity="0.05"/>
+  <g stroke="#f4f1e6" stroke-width="5" fill="none" stroke-linecap="round">
+    <line x1="34" y1="104" x2="206" y2="104"/>
+    <rect x="46" y="62" width="16" height="84" rx="5"/>
+    <rect x="68" y="76" width="13" height="56" rx="4"/>
+    <rect x="178" y="62" width="16" height="84" rx="5"/>
+    <rect x="159" y="76" width="13" height="56" rx="4"/>
+  </g>
+  <text x="120" y="176" text-anchor="middle" font-family="'Segoe Print','Bradley Hand',cursive" font-size="34" fill="#f2d16b">492</text>
+  <text x="120" y="204" text-anchor="middle" font-family="'Segoe Print','Bradley Hand',cursive" font-size="21" fill="#f4f1e6">Treino</text>
+</svg>
