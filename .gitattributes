@@ -1,0 +1,4 @@
+*.go linguist-language=Go
+*.py linguist-language=Python
+*.sh linguist-language=Shell
+assets/*.svg linguist-generated=true
